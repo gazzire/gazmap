@@ -1,91 +1,95 @@
 # GAZMAP 🥾
 
-**POWERED BY GAZIRE** · Site oficial: [gazire.com.br/gazmap](https://www.gazire.com.br/gazmap)
+<a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-009c3b?style=for-the-badge" alt="Ler em Português"></a>
 
-**App de trilhas livre, gratuito e offline.** Grave caminhadas, trilhas, corridas e pedais com GPS, mesmo sem sinal de celular.
+**POWERED BY GAZIRE** · Official site: [gazire.com.br/gazmap](https://www.gazire.com.br/gazmap)
 
-> Sem assinatura, sem anúncios, sem conta obrigatória. Seus dados ficam no seu celular.
-> Licença GPL v3: qualquer pessoa pode usar, estudar, modificar e compartilhar, e as melhorias continuam abertas.
+**Free, open and offline trail app.** Record walks, hikes, runs and bike rides with GPS, even with no phone signal.
 
-## Por que o GAZMAP existe
+> No subscription, no ads, no required account. Your data stays on your phone.
+> GPL v3 license: anyone can use, study, modify and share it, and improvements stay open.
 
-Os apps populares de atividade física vêm movendo recursos que eram gratuitos (como mapa offline, retrospectiva anual e rankings) para trás de assinaturas. O GAZMAP faz o caminho contrário: o essencial é grátis para sempre, e o código é da comunidade.
+The app itself is in Portuguese.
 
-## Recursos (v0.2)
+## Why GAZMAP exists
 
-- 🎯 **4 atividades** (Trilha, Caminhada, Corrida, Bike), GPS com tela apagada, pausa automática, "segure para finalizar"
-- 👣 **Passos e cadência**, com estimativa de distância quando o GPS falha
-- 🔊 **Avisos por voz** configuráveis (500 m a 20 km ou 5 a 60 min)
-- 🆘 **SOS por SMS sem internet**, Plano de trilha, "Você está bem?", aviso de bateria, alerta de pôr do sol, sinal de resgate e ficha de emergência
-- 🗺️ **Mapas offline grátis**: busca por nome, pacote de Minas Gerais, entorno de rotas
-- 🧭 **Navegação por rota** com alerta de fora da rota e "voltar por onde vim"
-- 📁 **GPX, TCX e FIT**: importe e exporte atividades e rotas (inclui arquivos .fit.gz exportados de outros apps)
-- 🥇 **Melhor Volta**: recordes, fantasma ao vivo e trechos favoritos
-- 👥 **Modo Grupo sem internet**: mapa do grupo, mensagens, ranking com pontos GAZ, pódio e SOS que viaja de celular em celular
-- 📊 Retrospectiva do ano, mapa de calor, conquistas e pontos marcados com foto
-- 🌐 Opcional: localização ao vivo por link
+Popular fitness apps have been moving features that used to be free (such as offline maps, year in review and rankings) behind subscriptions. GAZMAP goes the other way: the essentials are free forever, and the code belongs to the community.
 
-Veja o que vem depois no [ROADMAP](ROADMAP.md).
+## Features (v0.2)
 
-## Instalar (Android)
+- 🎯 **4 activities** (Hike, Walk, Run, Bike), GPS with the screen off, auto pause, "hold to finish"
+- 👣 **Steps and cadence**, with distance estimation when GPS fails
+- 🔊 Configurable **voice alerts** (500 m to 20 km, or 5 to 60 min)
+- 🆘 **SOS by SMS without internet**, trail plan, "Are you OK?", battery warning, sunset alert, rescue signal and emergency card
+- 🗺️ **Free offline maps**: search by name, Minas Gerais package, surroundings of routes
+- 🧭 **Route navigation** with off-route alert and "go back the way I came"
+- 📁 **GPX, TCX and FIT**: import and export activities and routes (including .fit.gz files exported from other apps)
+- 🥇 **Best Lap**: records, live ghost and favorite segments
+- 👥 **Group Mode without internet**: group map, messages, ranking with GAZ points, podium and an SOS that travels from phone to phone
+- 📊 Year in review, heat map, achievements and places marked with a photo
+- 🌐 Optional: live location by link
 
-1. Acesse [gazire.com.br/gazmap](https://www.gazire.com.br/gazmap) e toque em **Baixar para Android** (ou baixe `gazmap.apk` em [Releases](https://github.com/gazzire/gazmap/releases))
-2. No celular, permita "instalar apps de fontes desconhecidas"
-3. Abra o GAZMAP e permita a localização
+See what comes next in the [ROADMAP](ROADMAP.md).
 
-**Dica:** se a gravação parar com a tela apagada, desative a otimização de bateria para o GAZMAP (Configurações → Apps → GAZMAP → Bateria → Sem restrições).
+## Install (Android)
 
-## Desenvolver
+1. Go to [gazire.com.br/gazmap](https://www.gazire.com.br/gazmap) and tap **Baixar para Android** (Download for Android), or download `gazmap.apk` from [Releases](https://github.com/gazzire/gazmap/releases)
+2. On your phone, allow "install apps from unknown sources"
+3. Open GAZMAP and allow location access
 
-Requisitos: [Flutter (stable mais recente)](https://docs.flutter.dev/get-started/install) e JDK 17.
+**Tip:** if recording stops with the screen off, turn off battery optimization for GAZMAP (Settings → Apps → GAZMAP → Battery → Unrestricted).
+
+## Development
+
+Requirements: [Flutter (latest stable)](https://docs.flutter.dev/get-started/install) and JDK 17.
 
 ```bash
 git clone https://github.com/gazzire/gazmap.git
 cd gazmap
-bash tool/setup_android.sh   # gera a pasta android/ com as permissões
+bash tool/setup_android.sh   # generates the android/ folder with permissions
 flutter pub get
 flutter test
 flutter run
 ```
 
-A cada push, o GitHub Actions compila o APK. Ao criar uma tag `v*`, o APK é publicado em Releases.
+On every push, GitHub Actions builds the APK. When a `v*` tag is created, the APK is published in Releases.
 
-### Arquitetura
+### Architecture
 
 ```
 lib/
-├── main.dart                 # inicialização e tema
-├── models/                   # Track, TrackPoint, cálculos de estatística
+├── main.dart                 # startup and theme
+├── models/                   # Track, TrackPoint, statistics
 ├── services/
-│   ├── recorder.dart         # GPS, estatísticas ao vivo, voz
-│   ├── database.dart         # SQLite local
-│   ├── tile_cache.dart       # cache de mapas e download de áreas
-│   ├── place_search.dart     # busca de lugares (Nominatim/OSM)
-│   ├── gpx.dart              # exportação GPX
-│   └── settings.dart         # preferências
-├── screens/                  # telas
-└── widgets/                  # mapa base, estatísticas, altimetria
+│   ├── recorder.dart         # GPS, live statistics, voice
+│   ├── database.dart         # local SQLite
+│   ├── tile_cache.dart       # map cache and area download
+│   ├── place_search.dart     # place search (Nominatim/OSM)
+│   ├── gpx.dart              # GPX export
+│   └── settings.dart         # preferences
+├── screens/                  # screens
+└── widgets/                  # base map, statistics, elevation
 ```
 
-Decisões principais:
-- **Offline-first:** SQLite local; nenhum servidor é necessário
-- **Estatísticas confiáveis:** filtro de precisão do GPS, descarte de saltos impossíveis e histerese na altitude (evita a "subida fantasma")
-- **Sem dependências pesadas:** estado com `ChangeNotifier`, gráficos com `CustomPainter`
+Main decisions:
+- **Offline-first:** local SQLite; no server needed
+- **Reliable statistics:** GPS accuracy filter, impossible jumps discarded and altitude hysteresis (avoids the "phantom climb")
+- **No heavy dependencies:** state with `ChangeNotifier`, charts with `CustomPainter`
 
-## Contribuir
+## Contributing
 
-Contribuições são muito bem-vindas! Leia o [CONTRIBUTING](CONTRIBUTING.md).
+Contributions are very welcome! Read [CONTRIBUTING](CONTRIBUTING.md).
 
-## Créditos
+## Credits
 
-- Dados de mapa © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright)
-- Mapa topográfico © [OpenTopoMap](https://opentopomap.org) (CC-BY-SA)
-- Busca de lugares: [Nominatim](https://nominatim.org)
+- Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+- Topographic map © [OpenTopoMap](https://opentopomap.org) (CC-BY-SA)
+- Place search: [Nominatim](https://nominatim.org)
 
-Os servidores gratuitos de mapas têm limites de uso. O GAZMAP limita o tamanho de cada download e se identifica corretamente. Para uso intenso, configure seu próprio servidor de mapas em **Ajustes → Servidor próprio**.
+Free map servers have usage limits. GAZMAP limits the size of each download and identifies itself properly. For heavy use, set up your own map server in **Ajustes → Servidor próprio** (Settings → Own server).
 
-## Licença
+## License
 
-[GPL v3](LICENSE) © André Gazire e colaboradores. **POWERED BY GAZIRE.**
+[GPL v3](LICENSE) © André Gazire and contributors. **POWERED BY GAZIRE.**
 
-Termo adicional (GPL v3, seção 7b): versões modificadas devem preservar a atribuição "POWERED BY GAZIRE" no app e na documentação. Detalhes no arquivo [NOTICE](NOTICE).
+Additional term (GPL v3, section 7b): modified versions must preserve the "POWERED BY GAZIRE" attribution in the app and in the documentation. Details in the [NOTICE](NOTICE) file.
