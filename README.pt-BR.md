@@ -13,9 +13,11 @@
 
 Os apps populares de atividade física vêm movendo recursos que eram gratuitos (como mapa offline, retrospectiva anual e rankings) para trás de assinaturas. O GAZMAP faz o caminho contrário: o essencial é grátis para sempre, e o código é da comunidade.
 
-## Recursos (v0.2)
+## Recursos (v0.3)
 
 - 🎯 **4 atividades** (Trilha, Caminhada, Corrida, Bike), GPS com tela apagada, pausa automática, "segure para finalizar"
+- 🔵 **Seta de direção** na sua posição, mapa que gira com você ou fica com o norte para cima, e mapas Topográfico, Ruas e Satélite (só com internet)
+- 📱 **3 modos de tela** (mapa e dados, só mapa, só dados) e **aba Trilhas** com importar, exportar, busca e filtros
 - 👣 **Passos e cadência**, com estimativa de distância quando o GPS falha
 - 🔊 **Avisos por voz** configuráveis (500 m a 20 km ou 5 a 60 min)
 - 🆘 **SOS por SMS sem internet**, Plano de trilha, "Você está bem?", aviso de bateria, alerta de pôr do sol, sinal de resgate e ficha de emergência
