@@ -15,9 +15,11 @@ The app itself is in Portuguese.
 
 Popular fitness apps have been moving features that used to be free (such as offline maps, year in review and rankings) behind subscriptions. GAZMAP goes the other way: the essentials are free forever, and the code belongs to the community.
 
-## Features (v0.2)
+## Features (v0.3)
 
 - 🎯 **4 activities** (Hike, Walk, Run, Bike), GPS with the screen off, auto pause, "hold to finish"
+- 🔵 **Direction arrow** on your position, map that rotates with you or stays north up, and Topographic, Streets and Satellite (online only) maps
+- 📱 **3 screen modes** (map and data, map only, data only) and a **Trails tab** with import, export, search and filters
 - 👣 **Steps and cadence**, with distance estimation when GPS fails
 - 🔊 Configurable **voice alerts** (500 m to 20 km, or 5 to 60 min)
 - 🆘 **SOS by SMS without internet**, trail plan, "Are you OK?", battery warning, sunset alert, rescue signal and emergency card
