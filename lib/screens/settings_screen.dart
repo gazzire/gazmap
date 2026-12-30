@@ -43,6 +43,20 @@ class SettingsScreen extends StatelessWidget {
               value: s.liveShare,
               onChanged: (v) => s.setFlag('liveShare', v),
             ),
+            if (s.liveShare)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                child: TextFormField(
+                  initialValue: s.liveServer,
+                  keyboardType: TextInputType.url,
+                  autocorrect: false,
+                  decoration: const InputDecoration(
+                    labelText: 'Endereço do seu site (WordPress)',
+                    hintText: 'https://seusite.com',
+                  ),
+                  onChanged: (v) => s.setStr('liveServer', v.trim()),
+                ),
+              ),
             ListTile(
               leading: const Icon(Icons.emoji_events),
               title: const Text('Retrospectiva e conquistas'),

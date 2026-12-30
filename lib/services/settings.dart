@@ -220,7 +220,8 @@ class Settings extends ChangeNotifier {
 
   // Localização ao vivo
   bool get liveShare => flag('liveShare');
-  String get liveServer => str('liveServer', 'https://gazire.com.br');
+  // Sem endereço padrão: cada pessoa usa o próprio site.
+  String get liveServer => str('liveServer');
 
   // Modo Grupo
   String get groupName => str('groupName');
