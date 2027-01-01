@@ -43,6 +43,20 @@ class SettingsScreen extends StatelessWidget {
               value: s.liveShare,
               onChanged: (v) => s.setFlag('liveShare', v),
             ),
+            if (s.liveShare)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                child: TextFormField(
+                  initialValue: s.liveServer,
+                  keyboardType: TextInputType.url,
+                  autocorrect: false,
+                  decoration: const InputDecoration(
+                    labelText: 'Endereço do seu site (WordPress)',
+                    hintText: 'https://seusite.com',
+                  ),
+                  onChanged: (v) => s.setStr('liveServer', v.trim()),
+                ),
+              ),
             ListTile(
               leading: const Icon(Icons.emoji_events),
               title: const Text('Retrospectiva e conquistas'),
@@ -177,7 +191,7 @@ class SettingsScreen extends StatelessWidget {
             const _Header('Sobre'),
             const ListTile(
               leading: Icon(Icons.terrain),
-              title: Text('GAZMAP 0.3.3 · $poweredByText'),
+              title: Text('GAZMAP 0.3.4 · $poweredByText'),
               subtitle: Text(
                   'Software livre (GPL v3). Gratuito para sempre, sem anúncios '
                   'e sem conta. Seus dados ficam no seu celular.\n'

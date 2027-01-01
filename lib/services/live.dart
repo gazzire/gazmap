@@ -44,6 +44,11 @@ class LiveShare extends ChangeNotifier {
 
   Future<bool> start() async {
     if (active || starting) return active;
+    if (Settings.instance.liveServer.trim().isEmpty) {
+      error = 'Informe o endereço do seu site em Ajustes, em Localização ao vivo.';
+      notifyListeners();
+      return false;
+    }
     starting = true;
     error = null;
     notifyListeners();
