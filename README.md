@@ -33,6 +33,8 @@ Popular fitness apps have been moving features that used to be free (such as off
 
 See what comes next in the [ROADMAP](ROADMAP.md).
 
+The app ships with no live-location address. To use it, type the address of your own site in Settings.
+
 ## Install (Android)
 
 1. Go to [gazire.com.br/gazmap](https://www.gazire.com.br/gazmap) and tap **Baixar para Android** (Download for Android), or download `gazmap.apk` from [Releases](https://github.com/gazzire/gazmap/releases)

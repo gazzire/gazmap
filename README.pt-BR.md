@@ -31,6 +31,8 @@ Os apps populares de atividade física vêm movendo recursos que eram gratuitos 
 
 Veja o que vem depois no [ROADMAP](ROADMAP.md).
 
+O app não vem com endereço de localização ao vivo. Para usar, escreva em Ajustes o endereço do seu próprio site.
+
 ## Instalar (Android)
 
 1. Acesse [gazire.com.br/gazmap](https://www.gazire.com.br/gazmap) e toque em **Baixar para Android** (ou baixe `gazmap.apk` em [Releases](https://github.com/gazzire/gazmap/releases))
