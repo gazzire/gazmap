@@ -31,7 +31,7 @@ Os apps populares de atividade física vêm movendo recursos que eram gratuitos 
 
 Veja o que vem depois no [ROADMAP](ROADMAP.md).
 
-O app não vem com endereço de localização ao vivo. Para usar, escreva em Ajustes o endereço do seu próprio site.
+O app não vem com endereço de localização ao vivo. Para usar, escreva em Ajustes o endereço do seu próprio site ([como montar o seu servidor](server/wordpress/README.pt-BR.md)).
 
 ## Instalar (Android)
 

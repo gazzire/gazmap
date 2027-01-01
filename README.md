@@ -33,7 +33,7 @@ Popular fitness apps have been moving features that used to be free (such as off
 
 See what comes next in the [ROADMAP](ROADMAP.md).
 
-The app ships with no live-location address. To use it, type the address of your own site in Settings.
+The app ships with no live-location address. To use it, type the address of your own site in Settings ([how to set up your server](server/wordpress/README.md)).
 
 ## Install (Android)
 
