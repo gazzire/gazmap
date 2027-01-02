@@ -1,3 +1,5 @@
+![gazmap](capa-gazmap-grande.gif)
+
 # GAZMAP 🥾
 
 <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-009c3b?style=for-the-badge" alt="Ler em Português"></a>
